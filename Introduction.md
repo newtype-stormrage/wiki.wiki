@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/103725498/247046713-58634e58-5827-415d-a169-7f7432a03994.svg)
+<img width="30%" align="center" src="https://user-images.githubusercontent.com/103725498/247046713-58634e58-5827-415d-a169-7f7432a03994.svg"/>
 
 Naxion is a blockchain network tech and WEB 3.0 philosophy for building services, holding assets, transacting and communicating without being controlled by a central authority.
 We believe the network for WEB3.0 should have optimal decentralization, stability, higher transaction speed,and lower gas-fee.
