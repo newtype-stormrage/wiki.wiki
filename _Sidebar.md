@@ -1,6 +1,6 @@
 <h1>API Reference</h1>
 <ul>
-<li><a href="https://github.com/newtype-stormrage/wiki/wiki/Account-APIs">Welcome Function</a></li>
+<li><a href="#">Welcome Function</a></li>
 <li><a href="#">Ping Function</a></li>
 <li><a href="#">Get Transaction Gas Fee</a></li>
 <li><a href="#">Get Assigned Token Information</a></li>
