@@ -1,4 +1,4 @@
-# Welcome Function
+## Welcome Function
 
 ### Description
 * API 서버 체크
