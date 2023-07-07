@@ -2,7 +2,7 @@
 <ul>
 <li><a href="https://github.com/newtype-stormrage/wiki/wiki/Welcome-Function">Welcome Function</a></li>
 <li><a href="#">Ping Function</a></li>
-<li><a href="#">Get Transaction Gas Fee</a></li>
+<li><a href="https://github.com/newtype-stormrage/wiki/wiki/Get-Transaction-Gas-Fee">Get Transaction Gas Fee</a></li>
 <li><a href="#">Get Assigned Token Information</a></li>
 <li><a href="#">Get User Information</a></li>
 <li><a href="#">Asset Transfer</a></li>
