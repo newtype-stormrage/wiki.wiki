@@ -24,3 +24,29 @@
 | toaddress  | T | string | Gas fee 요청을 하는 players’ naxion contract address |
 | Amount | T | string | 자산 전송을 하려고하는 수량 |
 
+### response
+* Response type : string
+* Response value : 자산 전송을 위한 Transaction Gas Fee 예상금액 
+
+### Example code
+**Dotnet**
+```
+var client = new HttpClient();
+var request = new HttpRequestMessage(HttpMethod.Post, "API_ENDPOOINT/FUNCTION_PATH ");
+request.Headers.Add("Authorization", "Bearer Bearer Access_Token ");
+var content = new StringContent("{"node” : ”Naxion”,    ”curtype” : ”NXN”, “toemail” : “player’s Email” address” : ”Player’s Address,   ”amount” : ”1”}", null, "application/json");
+request.Content = content;
+var response = await client.SendAsync(request);
+response.EnsureSuccessStatusCode();
+Console.WriteLine(await response.Content.ReadAsStringAsync());
+```
+
+**NodeJS**
+```
+axios({
+  method:: 'post',
+url:: 'API_ENDPOINT/FUCTION_PATH',
+headers:: {'Authorization': 'Bearer Access_Token'},
+data: { node: “Naxion”, curtype: “NXN”, toemail: player’s email, toaddress: player’s Address, amount: amount to transfer}
+});
+```
