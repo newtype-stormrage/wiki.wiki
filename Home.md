@@ -1,5 +1,3 @@
-# Introduction
-
 <img width="100%" src="https://user-images.githubusercontent.com/103725498/251701440-c21610c3-d4ca-4073-a0cd-778622e907ef.png" />
 
 
