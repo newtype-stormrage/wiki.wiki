@@ -8,7 +8,7 @@ SIZN3 can be utilized in various fields such as gaming, e-commerce, content, hea
 
 ## Quick Start Guide
 
-1. 회원가입을 하세요. SIZN3 회원가입은 무료입니다.
+1. 회원가입이 필요합니다. SIZN3 회원가입은 무료입니다.
 1. 가입 및 로그인 하신 후 Dashboard에서 `API`메뉴로 이동합니다.
 1. Create API key를 통하여 API Key 생성하신 후, API key를 복사합니다.
 1. 복사한 API Key를 API Docs에서 제공하는 코드 예제를 사용하여 API를 호출하실 수 있습니다.
